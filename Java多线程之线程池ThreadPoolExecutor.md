@@ -5,13 +5,13 @@
 public class ThreadTest {
 
     public static void main(String[] args) throws InterruptedException, IOException {
-        int corePoolSize = 2;
-        int maximumPoolSize = 4;
-        long keepAliveTime = 10;
-        TimeUnit unit = TimeUnit.SECONDS;
-        BlockingQueue<Runnable> workQueue = new ArrayBlockingQueue<>(2);
-        ThreadFactory threadFactory = new NameTreadFactory();
-        RejectedExecutionHandler handler = new MyIgnorePolicy();
+        int corePoolSize = 2;  //核心线程池大小
+        int maximumPoolSize = 4;  //最大线程池大小
+        long keepAliveTime = 10;  //线程最大空闲时间
+        TimeUnit unit = TimeUnit.SECONDS;  //时间单位
+        BlockingQueue<Runnable> workQueue = new ArrayBlockingQueue<>(2);  //线程等待队列
+        ThreadFactory threadFactory = new NameTreadFactory();   //线程创建工厂
+        RejectedExecutionHandler handler = new MyIgnorePolicy();   //拒绝策略
         ThreadPoolExecutor executor = new ThreadPoolExecutor(corePoolSize, maximumPoolSize, keepAliveTime, unit,
                 workQueue, threadFactory, handler);
         executor.prestartAllCoreThreads(); // 预启动所有核心线程
