@@ -1,7 +1,9 @@
 ### 线程池说明：
-[https://blog.csdn.net/yinwenjie/article/details/50522458](https://blog.csdn.net/yinwenjie/article/details/50522458)
+* [https://blog.csdn.net/yinwenjie/article/details/50522458](https://blog.csdn.net/yinwenjie/article/details/50522458)
 
-### 线程池ThreadPoolExecutor的使用方法使用
+* [https://www.jianshu.com/p/125ccf0046f3](https://www.jianshu.com/p/125ccf0046f3)
+
+### 线程池ThreadPoolExecutor的使用方法
 参考：[https://www.jianshu.com/p/f030aa5d7a28](https://www.jianshu.com/p/f030aa5d7a28)
 
 ````
