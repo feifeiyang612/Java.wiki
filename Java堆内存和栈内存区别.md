@@ -1,3 +1,5 @@
+参考博文:
+[https://blog.csdn.net/bntx2jsqfehy7/article/details/83508006](https://blog.csdn.net/bntx2jsqfehy7/article/details/83508006)
 ## Java把内存划分成两种：一种是栈内存，一种是堆内存。
 
 ### 一、栈内存
